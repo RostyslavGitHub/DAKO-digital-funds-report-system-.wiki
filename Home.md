@@ -11,8 +11,8 @@ Welcome to the DAKO-digital-funds-report-system- wiki!
 
 Далі робота буде проходити у Google Sheets.
 
-7. Змініть у колонці "D" формат чисел на "Plain text".
-8. У новому spreadsheet файлі перейдіть до вкладки "Extensions" -> "App Script".
+7. У новому spreadsheet файлі змініть у колонці "D" формат чисел на "Plain text".
+8. Перейдіть до вкладки "Extensions" -> "App Script".
 9. У відкрившомуся вікні перенесіть код з файлу "macros.js".
 10. Вставте масив даних з консолі у масив "folderInfo".
 11. Застосуйте код кнопкою "Deploy" -> "New deployment" -> "Select type" -> "Web app" -> "Deploy".
